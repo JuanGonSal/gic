@@ -107,7 +107,7 @@ This completes the proof. ∎
 ## Consequences
 
 - **The flat interval is the unique asymptotic maximiser.** Among smooth causal intervals in 1+1 dimensions, it alone maximises the limit of ⟨N<sub>k</sub>⟩/N − ln N, for every fixed k. At finite N a slightly positive curvature can give a few more links than flat space.
-- **The loss does not depend on k.** It cancels at order N in the Benincasa–Dowker combination N − 2N₀ + 4N₁ − 2N₂. For smooth h the mean of that combination tends to 1 + ¼∫R dV. This needs a separate expansion and does not follow from the error term above; Machet and Wang (2020) have it at first order in R. Link counts carry the further information I, which starts at order R².
+- **The loss does not depend on k.** It cancels at order N in the Benincasa–Dowker combination N − 2N₀ + 4N₁ − 2N₂. For smooth h the mean of that combination tends to 1 + ¼∫R dV. This does not follow from the error term above and is proved separately below. Link counts carry the further information I, which starts at order R².
 - **Small intervals.** For curvature R and volume V, I = R²V²/1152 at leading order. This agrees with the first-order series of Machet and Wang for 1+1 links, which leaves no term linear in R at order N once expressed through the mean number of elements.
 - **Locality test of Glaser and Surya.** The standard deviation of N₀ is O(√N ln²N), as shown below. For a fixed curved interval the link count therefore leaves the band ±√N around the flat value with probability tending to one.
 
@@ -120,6 +120,64 @@ This completes the proof. ∎
 5. By Cauchy–Schwarz the mean of Δ² is O(ln⁴N), so Var N₀ = O(N ln⁴N). ∎
 
 The power of ln N is probably not sharp.
+
+## The Benincasa–Dowker mean: an exact identity
+
+Let E be the mean of N − 2N₀ + 4N₁ − 2N₂. The theorem shows that its terms of order N cancel. A separate argument gives the value of what remains, for every N.
+
+Write x = (u, v) and y = (u′, v′). Let H be the distribution function of h, and put f(w) = (1−w)<sup>N−2</sup>. Define
+
+```math
+L(x,y)=\partial_u\partial_v\ln V(x,y),\qquad M(y)=\partial_{u'}\partial_{v'}\ln H(y),\qquad \Theta(w)=wf(w)+\int_0^w f(t)\,dt
+```
+
+**Proposition.** Let h be positive and four times continuously differentiable on the closed square. For every N ≥ 2,
+
+```math
+E=1-N(N-1)\Big[\int H^2M\,f(H)\,dy+\iint_{x<y}h(y)\,V^2L\,\Theta''(V)\,dx\,dy\Big]
+```
+
+and, as N → ∞,
+
+```math
+E=1+\frac14\int R\,dV+O\Big(\frac{\ln N}{N}\Big)=1+\frac12\ln\frac{h(0,0)\,h(1,1)}{h(0,1)\,h(1,0)}+O\Big(\frac{\ln N}{N}\Big)
+```
+
+In flat space L and M vanish, so E = 1 for every N.
+
+### Proof of the identity
+
+V(x, y) is the product (u′−u)(v′−v) times F(x, y), the average of h over the interval, which is smooth and positive. So L is the same mixed derivative of ln F. It is bounded up to the diagonal, together with the derivatives of L used below; the highest one needs four derivatives of h. The same holds for M.
+
+The binomial weights of N₀, N₁ and N₂ combine into a second derivative:
+
+```math
+E=N-N(N-1)\iint_{x<y}h(x)\,h(y)\,\big(w^2f\big)''\Big|_{w=V}\,dx\,dy
+```
+
+Since ∂ᵤ∂ᵥV = h(x), the definition of L gives, for any smooth function G,
+
+```math
+\partial_u\partial_vG(V)=h(x)\,\big(wG'\big)'\Big|_{w=V}-V^2L\,G''(V)
+```
+
+1. Take G = Θ. Then wΘ′ = (w²f)′, so h(x)(w²f)″ = ∂ᵤ∂ᵥΘ(V) + V²LΘ″(V). Integrate over x < y. Because V = 0 when u = u′ or v = v′, and Θ(0) = 0, the first term gives Θ(H(y)).
+2. Take G(w) = ∫₀ʷ(w−t)f(t)dt, for which (wG′)′ = Θ and G″ = f. The same formula applied to H gives ∫h(y)Θ(H)dy = G(1) + ∫H²M f(H)dy.
+3. Here G(1) = 1/N, so N − N(N−1)G(1) = 1. This is the identity.
+
+### Proof of the limit
+
+V is at least min h times the product of the sides of the interval. The set of y with H(y) < w therefore has area O(w ln 1/w). The same bound holds for the set of pairs with V < w, and for those with y on an outer edge or at the outer corner of the square. The first integral is then O(ln N/N) after multiplication by N(N−1), because f decays like e<sup>−NH</sup>.
+
+For the second, apply the same formula in the variables of y, with G = Λ and
+
+```math
+\Lambda(w)=w^2f(w)-2\int_0^w t f(t)\,dt,\qquad \big(w\Lambda'\big)'=w^2\,\Theta''
+```
+
+It becomes ∬L ∂ᵤ′∂ᵥ′Λ(V) plus a term with V²Λ″(V), which is again O(ln N/N). The function N(N−1)Λ(V) is bounded, vanishes at V = 0 and tends to −2 for V > 0. Integrate by parts in y, where the edges V = 0 contribute nothing. The remaining boundary and bulk terms add up to −2L(x, x), with the same error.
+
+At coincident points L(x, x) = ¼ ∂ᵤ∂ᵥ ln h(x), because F(x, y) equals h at the midpoint up to terms in (u′−u)² and (v′−v)² that do not contribute there. Hence E tends to 1 + ½∬∂ᵤ∂ᵥ ln h, which is the stated limit. ∎
 
 ## Constant curvature
 
@@ -145,7 +203,7 @@ Remove the band 1 < u + v < 1 + δ from a uniform density ρ. Pairs facing each 
 
 ## Checks
 
-The closed form agrees with direct integration of I to eight digits for the five values of Θ above, with either sign. An independent derivation and computation reproduced it. Link counts were compared with the flat case. The finite-N column is a numerical integral of the exact mean, which does not use the theorem.
+The closed form agrees with direct integration of I to eight digits for the five values of Θ above, with either sign. An independent derivation and computation reproduced it. For a non-symmetric polynomial density, both sides of the exact identity for E agree to ten digits or better at N = 4, 10, 40 and 160. For constant curvature its limit is 1 + 4Θ; quadrature at N = 20,000 gives 4.984 for Θ = 1 and −3.000 for Θ = −1. Link counts were compared with the flat case. The finite-N column is a numerical integral of the exact mean, which does not use the theorem.
 
 | Case | Sprinkled | Exact mean at finite N | Limit −I |
 | --- | --- | --- | --- |
@@ -164,9 +222,11 @@ The closest result is that of T. G. Hamilton (2026), who computes the links at t
 
 Glaser and Surya (2013) give the interval abundances of flat diamonds, to which the theorem reduces when I = 0. Machet and Wang (2020) give the first-order curvature corrections in small diamonds. Eppstein and Simons (2011) discuss Hasse diagrams of two-dimensional orders and the order N ln N of their edges for uniform points. Kenyon et al. study the entropy of permutons, which equals −I once each coordinate is transformed to have a uniform marginal.
 
+The limit 1 + ¼∫R dV is not new. Machet and Wang have it at first order in R. A Zenodo preprint of December 2026, [Mixed-corner laws for the two-dimensional causal-set action](https://zenodo.org/records/24871356), states it for general regions with corners; we have seen only its description. We found no earlier statement of the exact identity at finite N.
+
 ## Status and use of AI
 
-This text has not been peer reviewed, and no specialist has checked it. The proof, the closed form and the tables have been checked by numerical tests and by separate AI reviews only. Our literature searches found no earlier statement of the theorem, which does not establish priority. Corrections and references to earlier work are welcome.
+This text has not been peer reviewed, and no specialist has checked it. The proof, the exact identity, the closed form and the tables have been checked by numerical tests and by separate AI reviews only. Our literature searches found no earlier statement of the theorem, which does not establish priority. Corrections and references to earlier work are welcome.
 
 An AI system (Claude, Anthropic) was used extensively: in finding and writing the proofs, in the programs, in the literature search, in the checks and in the text. The author takes responsibility for the content.
 
