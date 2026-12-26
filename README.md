@@ -1,0 +1,45 @@
+# Causal-set links in 1+1 dimensions count mutual information
+
+Preprint and code. Not peer reviewed.
+
+A link in a causal set is a relation with nothing in between. For a random sprinkling of N elements into a causal interval of a 1+1 dimensional spacetime, the mean number of links is
+
+```math
+\langle N_0\rangle = N\,[\ln N+\gamma-2-I]+O(\sqrt N)
+```
+
+where I is the mutual information between the two null coordinates of a random element. It vanishes only when the interval is flat. For constant curvature R and volume V it has a closed form in Θ = RV/16.
+
+- Read the article: [article.md](article.md) or [article.pdf](article.pdf)
+- Run the checks: see below
+
+## Code
+
+Python 3 with NumPy and SciPy, and a C compiler.
+
+| File | What it does | Time |
+| --- | --- | --- |
+| `code/constant_curvature.py` | Closed form of I against direct integration | seconds |
+| `code/exact_mean.py` | Exact mean at finite N, without using the theorem | about 1 minute |
+| `code/void_band.py` | Shows that the theorem fails when the density has gaps | seconds |
+| `code/sprinkle.c` | Counts links in random sprinklings | minutes |
+
+```
+cd code
+python3 constant_curvature.py
+python3 exact_mean.py
+python3 void_band.py
+gcc -O3 -o sprinkle sprinkle.c -lm && ./sprinkle 1 20000 300 1
+```
+
+## Status
+
+No specialist has checked the proof. We found no earlier statement of the theorem, which does not establish priority. If you know of one, or find an error, please open an issue.
+
+The closest related work is T. G. Hamilton, [Causal-set links see light-cone focusing](https://doi.org/10.5281/zenodo.23851815) (2026), which treats dimension 3 and higher.
+
+An AI system (Claude, Anthropic) was used extensively in the proofs, programs, literature search, checks and text. The author takes responsibility for the content.
+
+## Author
+
+Juan González Salgueiro
