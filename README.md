@@ -47,3 +47,7 @@ An AI system (Claude, Anthropic) was used extensively in the proofs, programs, l
 ## Author
 
 Juan González Salgueiro
+
+## Licence
+
+Text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), code under the [MIT License](code/LICENSE). See [LICENSE.md](LICENSE.md).
