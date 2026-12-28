@@ -28,6 +28,19 @@ A and C are integrals over the light cone, and R is the scalar curvature at the 
 - Read it: [article.md](links-at-the-tip/article.md) or [article.pdf](links-at-the-tip/article.pdf)
 - Programs: `links-at-the-tip/code`. `tip_de_sitter.py` and `tip_plane_wave.py` take seconds; `tip_friedmann.py` takes about 10 minutes and also needs mpmath.
 
+## Third article: phases of flat sprinklings
+
+In a quantum sum over causal sets each one enters with the phase of its action. Do the random sprinklings of one flat region reinforce each other? In two dimensions, with the Benincasa–Dowker action and no smearing, they do not. For n points and every coupling b that is not a multiple of 2π,
+
+```math
+\left|\mathbb E\,e^{ibS}\right|\le n^{-cn},\qquad S=N_0-2N_1+N_2,\quad c>0
+```
+
+for large n. The constant c from the proof is tiny. The article also has simulations of the smeared action in two and four dimensions.
+
+- Read it: [article.md](phases-of-flat-sprinklings/article.md) or [article.pdf](phases-of-flat-sprinklings/article.pdf)
+- Programs: `phases-of-flat-sprinklings/code`. The compile commands are at the top of `exchanges.py` (seconds) and `smearing.py` (about 5 minutes). `first_order_4d.py` takes about 7 minutes.
+
 ## Code of the first article
 
 Python 3 with NumPy, SciPy and SymPy, and a C compiler.
@@ -53,7 +66,7 @@ gcc -O3 -o sprinkle sprinkle.c -lm && ./sprinkle 1 20000 300 1
 
 ## Status
 
-No specialist has checked the proofs. We found no earlier statement of the two theorems, which does not establish priority. If you know of one, or find an error, please open an issue.
+No specialist has checked the proofs. We found no earlier statement of the theorems of the three articles, which does not establish priority. If you know of one, or find an error, please open an issue.
 
 The closest related work is T. G. Hamilton, [Causal-set links see light-cone focusing](https://doi.org/10.5281/zenodo.23851815) (2026), which treats dimension 3 and higher.
 
