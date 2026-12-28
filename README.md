@@ -15,7 +15,20 @@ The article also gives an exact identity, at every N, for the mean of the Beninc
 - Read the article: [article.md](article.md) or [article.pdf](article.pdf)
 - Run the checks: see below
 
-## Code
+## Second article: links at the tip of a causal diamond
+
+T. G. Hamilton (2026) found the leading term, at high density ρ, of the mean number of links at the tip of a small causal diamond in curved spacetime. The second article gives the next terms in 3+1 dimensions:
+
+```math
+E=A\sqrt\rho-3\ln\rho+C-\frac14\left(\frac32\right)^{3/2}R\,\frac{\ln\rho}{\sqrt\rho}+O\left(\frac{1}{\sqrt\rho}\right)
+```
+
+A and C are integrals over the light cone, and R is the scalar curvature at the tip.
+
+- Read it: [article.md](links-at-the-tip/article.md) or [article.pdf](links-at-the-tip/article.pdf)
+- Programs: `links-at-the-tip/code`. `tip_de_sitter.py` and `tip_plane_wave.py` take seconds; `tip_friedmann.py` takes about 10 minutes and also needs mpmath.
+
+## Code of the first article
 
 Python 3 with NumPy, SciPy and SymPy, and a C compiler.
 
@@ -40,7 +53,7 @@ gcc -O3 -o sprinkle sprinkle.c -lm && ./sprinkle 1 20000 300 1
 
 ## Status
 
-No specialist has checked the proof. We found no earlier statement of the theorem, which does not establish priority. If you know of one, or find an error, please open an issue.
+No specialist has checked the proofs. We found no earlier statement of the two theorems, which does not establish priority. If you know of one, or find an error, please open an issue.
 
 The closest related work is T. G. Hamilton, [Causal-set links see light-cone focusing](https://doi.org/10.5281/zenodo.23851815) (2026), which treats dimension 3 and higher.
 
