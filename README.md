@@ -39,7 +39,7 @@ In a quantum sum over causal sets each one enters with the phase of its action. 
 for large n. The constant c from the proof is tiny. The article also has simulations of the smeared action in two and four dimensions.
 
 - Read it: [article.md](phases-of-flat-sprinklings/article.md) or [article.pdf](phases-of-flat-sprinklings/article.pdf)
-- Programs: `phases-of-flat-sprinklings/code`. The compile commands are at the top of `exchanges.py` (seconds) and `smearing.py` (about 5 minutes). `first_order_4d.py` takes about 7 minutes.
+- Programs: `phases-of-flat-sprinklings/code`. The compile commands are at the top of `exchanges.py` (seconds) and `smearing.py` (about 5 minutes). `first_order_4d.py` takes about 7 minutes. `slab4d.py` takes about 1 minute.
 
 ## Code of the first article
 

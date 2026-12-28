@@ -2,7 +2,7 @@
 
 Juan González Salgueiro
 
-Preprint, 28 December 2026. Not peer reviewed.
+Preprint, 28 December 2026; slab added 29 December 2026. Not peer reviewed.
 
 ## Abstract
 
@@ -10,7 +10,7 @@ In causal set theory a spacetime region is replaced by a random sprinkling of po
 
 In two dimensions, with the Benincasa–Dowker action and no smearing, they do not. The average of the phase over sprinklings of n points falls faster than any exponential in n, at every coupling except those where all phases are trivial. The proof exchanges coordinates of nearby points, at all scales at once.
 
-We then look at smearing over a length ℓ<sub>k</sub>. In two dimensions a variance formula stated in an unrefereed record implies that the phases align if ℓ<sub>k</sub> is much larger than (ℓ²L)<sup>1/3</sup>, where ℓ is the discreteness length and L the size of the region. In four dimensions, with ℓ equal to the reduced Planck length, simulations at a fixed number of points show no such rescue for a causal diamond: at fixed L/ℓ<sub>k</sub> the variance of the action in units of ħ tends to a nonzero limit as L/ℓ grows, and this limit increases with L/ℓ<sub>k</sub>.
+We then look at smearing over a length ℓ<sub>k</sub>. In two dimensions a variance formula stated in an unrefereed record implies that the phases align if ℓ<sub>k</sub> is much larger than (ℓ²L)<sup>1/3</sup>, where ℓ is the discreteness length and L the size of the region. In four dimensions, with ℓ equal to the reduced Planck length, simulations at a fixed number of points show no such rescue for a causal diamond: at fixed L/ℓ<sub>k</sub> the variance of the action in units of ħ tends to a nonzero limit as L/ℓ grows, and this limit increases with L/ℓ<sub>k</sub>. A slab between two flat faces, which has no joint, shows what remains: almost all of this variance per unit area comes from events within three smoothing lengths of the faces.
 
 ## What was known and what is new
 
@@ -22,6 +22,7 @@ We then look at smearing over a length ℓ<sub>k</sub>. In two dimensions a vari
 | Path sums over all causal sets: bounds, and dominance of three-layer orders when the phase per link is within 0.12 of a multiple of 2π | Canli (2026), who does not treat 2D orders |
 | Theorem 1: the phases of flat 2D sprinklings cancel faster than exponentially | This note; we know of no earlier proof |
 | Simulations of the average phase in 2D and 4D, at fixed n | This note |
+| Depth profile of the fluctuations of the 4D action in a slab without a joint | This note; we know of no earlier calculation |
 
 ## Theorem
 
@@ -152,7 +153,46 @@ At fixed T up to 10 the variance does not tend to zero as n grows; it settles at
 
 That the limit is not zero is consistent with Canli’s Theorem 5, whose first term, for Poisson n, is √T(2.56 ln T + O(1)) in these units and does not contain n. Our values of T are too small to test the logarithm or its coefficient. In the simulations at fixed n the average phase has modulus close to 1 only for T up to about 3, that is, for ℓ<sub>k</sub> comparable to the size of the diamond.
 
-Two cautions. This term comes from the mean effect of adding one point. For large T it is of the order of the area of the joint in units of ℓ<sub>k</sub>², times ln T. Canli (Theorem 12) proves a lower bound of this form for other causal intervals whose joint has a regular point. We make no claim for regions without a joint. The term also carries a factor (ℓ/ℓ<sub>p</sub>)⁴, so at fixed T it is small if (ℓ/ℓ<sub>p</sub>)⁴ √T ln T is small.
+Two cautions. This term comes from the mean effect of adding one point. For large T it is of the order of the area of the joint in units of ℓ<sub>k</sub>², times ln T. Canli (Theorem 12) proves a lower bound of this form for other causal intervals whose joint has a regular point. The next section treats a region without a joint. The term also carries a factor (ℓ/ℓ<sub>p</sub>)⁴, so at fixed T it is small if (ℓ/ℓ<sub>p</sub>)⁴ √T ln T is small.
+
+### A region without a joint
+
+Take the slab [0, H] × T³, with side at least 2H. It has two flat spacelike faces and no joint. We use ℓ<sub>k</sub> = 1 as the unit of length, a Poisson number of points and ℓ = ℓ<sub>p</sub>. Let V(x, y) be the volume of the interval between x and y, and
+
+```math
+F(V)=e^{-V}\big(1-9V+8V^2-\tfrac43V^3\big).
+```
+
+Adding one point z at depth d changes the action on average by (4/√6) √ε g(d), with
+
+```math
+g(d)=1-\int_{y<z}F(V(y,z))-\int_{x>z}F(V(z,x))-\iint_{y<z<x}F'(V(y,x)).
+```
+
+This holds for every ε, because the mean of f over a Poisson number of points with mean V/ε is F(V). The part of the action that is a sum over single points then gives a lower bound for the variance that does not contain ε:
+
+```math
+\mathrm{Var}\ge\frac{8}{3}\int g^2 .
+```
+
+Numerically, with the second face at distance 40:
+
+| d | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 6 | 8 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| g(d) | 1.017 | 0.559 | −1.449 | −0.634 | 0.098 | 0.0164 | 0.0024 | 0.0007 | 0.0003 |
+
+The bound is 5.30 per face and unit of area. Of it, 3.5% comes from depths greater than 2 and 0.11% from depths greater than 3. At large depth g falls roughly as 2.8/d⁴.
+
+We tested the formula in simulations with exactly n points and side 2H. Fixing n replaces ∫g² by ∫g² − (∫g)²/vol.
+
+| H | First-order term | n = 1000 | n = 4000 |
+| --- | --- | --- | --- |
+| 1 | 1.262 | 1.300 ± 0.020 | 1.275 ± 0.045 |
+| 1.3 | 20.71 | 21.37 ± 0.47 | 21.6 ± 1.0 |
+
+So a joint is not needed: at fixed H and L the variance does not vanish as ℓ → 0, and it grows at least as the area of the faces. But adding a point deep inside costs almost nothing on average. What smearing fails to remove at this order is a boundary effect.
+
+Three limits. The simulated slabs are too thin to have an interior, so they test the formula and not the depth profile, which comes from the integral. The profile concerns the first-order term only; the other terms vanish as ℓ → 0 at fixed H and L, but their size grows quickly with H. And the small tail of g is multiplied by the area: in a slab of side L the part of the variance deeper than d is roughly 6L³/d⁷ for large d, so it is small only if d is much larger than L<sup>3/7</sup>.
 
 ## What this does not say
 
@@ -164,11 +204,11 @@ Two cautions. This term comes from the mean effect of adding one point. For larg
 
 ## Programs
 
-The folder `code` has the programs. `exchanges.py` checks the three lemmas. `smearing.py` makes the tables of the sections on smearing and the numbers for a Poisson number of points. `first_order_4d.py` calculates the limits of the first-order term in four dimensions.
+The folder `code` has the programs. `exchanges.py` checks the three lemmas. `smearing.py` makes the tables of the sections on smearing and the numbers for a Poisson number of points. `first_order_4d.py` calculates the limits of the first-order term in four dimensions. `slab4d.py` and `slab4d.c` are for the slab.
 
 ## Status and use of AI
 
-This text has not been peer reviewed, and no specialist has checked it. The part that most needs one is the proof of Theorem 1. The Zenodo records cited here were read only through their descriptions or through other papers. Our literature searches, the last on 28 December 2026, found no earlier statement of Theorem 1, which does not establish priority. Corrections and references to earlier work are welcome.
+This text has not been peer reviewed, and no specialist has checked it. The part that most needs one is the proof of Theorem 1. The Zenodo records cited here were read only through their descriptions or through other papers. Our literature searches, the last on 28 December 2026, found no earlier statement of Theorem 1 or of the slab profile, which does not establish priority. Corrections and references to earlier work are welcome.
 
 An AI system (Claude, Anthropic) was used extensively: in finding and writing the proof, in the programs, in the literature search, in the checks and in the text. All reviews before posting were done by AI. The author takes responsibility for the content.
 
