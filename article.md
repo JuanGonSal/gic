@@ -2,7 +2,7 @@
 
 Juan González Salgueiro
 
-Preprint, 26 December 2026. Not peer reviewed.
+Preprint, 28 December 2026. Not peer reviewed.
 
 ## Abstract
 
@@ -121,6 +121,22 @@ This completes the proof. ∎
 
 The power of ln N is probably not sharp.
 
+### Links of the first element
+
+The formula for Φ(x) in the proof also holds at the lower corner of the square. If the lower tip of the interval is added as an element, its mean number of links is
+
+```math
+\Phi(0)=\ln N+\gamma+\ln\frac{R_1R_2}{h(0,0)}+O\big(N^{-\alpha/2}\big),\qquad R_1=\int_0^1h(u,0)\,du,\quad R_2=\int_0^1h(0,v)\,dv
+```
+
+In flat space the third term vanishes, in agreement with the exact value H<sub>N</sub>. For constant curvature it equals ln[ε/(Θ(1+ε)²)], in the notation of the section on constant curvature. Bolognesi and Lamb simulated a de Sitter interval of proper time 5 in units of the curvature radius. There the term is −1.315, with nothing left to adjust.
+
+| N | This formula | Our sprinklings | Fit published by Bolognesi and Lamb, 0.890 ln N | Flat, H<sub>N</sub> |
+| --- | --- | --- | --- | --- |
+| 500 | 5.48 | 5.495 ± 0.014 | 5.53 | 6.79 |
+| 1,000 | 6.17 | 6.174 ± 0.015 | 6.15 | 7.49 |
+| 2,000 | 6.86 | 6.853 ± 0.016 | 6.76 | 8.18 |
+
 ## The Benincasa–Dowker mean: an exact identity
 
 Let E be the mean of N − 2N₀ + 4N₁ − 2N₂. The theorem shows that its terms of order N cancel. A separate argument gives the value of what remains, for every N.
@@ -218,11 +234,11 @@ The entry for the empty band is the predicted excess from the previous section, 
 
 ## Relation to other work
 
-The closest result is that of T. G. Hamilton (2026), who computes the links at the tip of a small curved diamond in every dimension d ≥ 3. There, links lie along the light cone and respond to the focusing of its rays, at first order in the Ricci tensor. The case of 1+1 dimensions is not included. It behaves differently: there is no focusing, and the response begins at second order in curvature. We know this work from its abstract and from papers that cite it.
+The closest result is that of T. G. Hamilton (2026), who computes the links at the tip of a small curved diamond in every dimension d ≥ 3. There, links lie along the light cone and respond to the focusing of its rays, at first order in the Ricci tensor. The case of 1+1 dimensions is not included. It behaves differently: there is no focusing, and the response begins at second order in curvature. In 1+1 dimensions, Bolognesi and Lamb (2016) showed that the first element of a flat interval has H<sub>N</sub> links on average, the harmonic number. For a de Sitter interval they measured logarithmic growth by simulation, without a formula. The theorem concerns the total number of links, for any smooth curvature; its local form also accounts for their de Sitter data.
 
 Glaser and Surya (2013) give the interval abundances of flat diamonds, to which the theorem reduces when I = 0. Machet and Wang (2020) give the first-order curvature corrections in small diamonds. Eppstein and Simons (2011) discuss Hasse diagrams of two-dimensional orders and the order N ln N of their edges for uniform points. Kenyon et al. study the entropy of permutons, which equals −I once each coordinate is transformed to have a uniform marginal.
 
-The limit 1 + ¼∫R dV is not new. Machet and Wang have it at first order in R. A Zenodo preprint of December 2026, [Mixed-corner laws for the two-dimensional causal-set action](https://zenodo.org/records/24871356), states it for general regions with corners; we have seen only its description. We found no earlier statement of the exact identity at finite N.
+The limit 1 + ¼∫R dV is not new. Machet and Wang have it at first order in R. A Zenodo record of December 2026 (24871356) also stated it, for general regions with corners. Zenodo removed that record on 18 December 2026; we saw only its description and do not rely on it. We found no earlier statement of the exact identity at finite N.
 
 ## Status and use of AI
 
@@ -238,3 +254,4 @@ An AI system (Claude, Anthropic) was used extensively: in finding and writing th
 4. T. G. Hamilton, [Causal-set links see light-cone focusing](https://doi.org/10.5281/zenodo.23851815), Zenodo preprint (1 November 2026).
 5. R. Kenyon, D. Král’, C. Radin and P. Winkler, [Permutations with fixed pattern densities](https://arxiv.org/abs/1506.02340), Random Structures and Algorithms 56, 220 (2020).
 6. L. Machet and J. Wang, [On the continuum limit of Benincasa–Dowker–Glaser causal set action](https://arxiv.org/abs/2007.13192), Class. Quantum Grav. 38, 015010 (2021).
+7. T. Bolognesi and A. Lamb, Simple indicators for Lorentzian causets, Class. Quantum Grav. 33, 185004 (2016), arXiv:1407.1649.

@@ -24,6 +24,7 @@ Python 3 with NumPy, SciPy and SymPy, and a C compiler.
 | `code/constant_curvature.py` | Closed form of I against direct integration | seconds |
 | `code/exact_mean.py` | Exact mean at finite N, without using the theorem | about 1 minute |
 | `code/action_identity.py` | Exact identity for the mean of N − 2N₀ + 4N₁ − 2N₂ | seconds |
+| `code/first_element.py` | Links of the first element of a de Sitter interval | seconds |
 | `code/void_band.py` | Shows that the theorem fails when the density has gaps | seconds |
 | `code/sprinkle.c` | Counts links in random sprinklings | minutes |
 
@@ -32,6 +33,7 @@ cd code
 python3 constant_curvature.py
 python3 exact_mean.py
 python3 action_identity.py
+python3 first_element.py
 python3 void_band.py
 gcc -O3 -o sprinkle sprinkle.c -lm && ./sprinkle 1 20000 300 1
 ```
