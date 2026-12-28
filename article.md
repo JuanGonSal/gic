@@ -240,7 +240,7 @@ Glaser and Surya (2013) give the interval abundances of flat diamonds, to which 
 
 The limit 1 + ¼∫R dV is not new. Machet and Wang have it at first order in R. A Zenodo record of December 2026 (24871356) also stated it, for general regions with corners. Zenodo removed that record on 18 December 2026; we saw only its description and do not rely on it. We found no earlier statement of the exact identity at finite N.
 
-The corner ratio R₁R₂/h(0,0), which gives the links of the first element, also appears in a Zenodo preprint of 10 December 2026, [The exact geometric constant in causal-action fluctuations on curved null diamonds](https://zenodo.org/records/25033435). There its logarithm enters the variance of the two-dimensional action, not the mean number of links. We have seen only its description.
+The corner ratio R₁R₂/h(0,0), which gives the links of the first element, also appeared in a Zenodo record of 10 December 2026 (25033435). There its logarithm enters the variance of the two-dimensional action, not the mean number of links. Zenodo removed that record on 18 December 2026 as well; we saw only its description and do not rely on it.
 
 ## Status and use of AI
 
