@@ -47,7 +47,7 @@ Can a quantum sum over causal sets find the geometries of Einstein's equations i
 
 1. The mean smeared action responds to curvature with the coefficient that general relativity requires. This was checked for the conformal factor only.
 2. The entropy of a random sprinkling also depends on the geometry, at order n. In four dimensions, among the conformally flat diamonds we simulated, positively curved ones have more entropy than the flat one.
-3. Except at isolated values of the parameters, no scalar amplitude for sequential growth can carry the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality.
+3. Except at isolated values of the parameters, no scalar amplitude for sequential growth can carry the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality. The same holds for operator amplitudes if each operator is that phase times a positive operator.
 
 - Read it: [article.md](action-against-entropy/article.md) or [article.pdf](action-against-entropy/article.pdf)
 - Programs: `action-against-entropy/code`. The compile commands are at the top of each file. `growth.py` and `entropy_exact_2d.py` take seconds, `growth_lp.py` less than a minute, and `entropy_tables.py` about 35 minutes.

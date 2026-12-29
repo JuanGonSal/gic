@@ -12,7 +12,7 @@ The action does its part. For time-dependent conformal perturbations of flat spa
 
 The weight does not cooperate. The entropy of a random sprinkling of n points changes with the geometry by an amount of order n. In two dimensions this is known and favours the flat diamond. In four dimensions our simulations with up to 256 points show that, among conformally flat diamonds, positively curved ones have more entropy than the flat one.
 
-Sequential growth does not repair this in its simplest form. Except at isolated values of the parameters, no scalar growth amplitude can have the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality, whatever positive factor multiplies it.
+Sequential growth does not repair this in its simplest form. Except at isolated values of the parameters, no scalar growth amplitude can have the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality, whatever positive factor multiplies it. The same holds for amplitudes that are operators, if each one is the phase of the action times a positive operator.
 
 ## What was known and what is new
 
@@ -25,7 +25,7 @@ Sequential growth does not repair this in its simplest form. Except at isolated 
 | Two natural forms of quantum Bell causality lead back to complex sequential growth | Srivastava and Surya (2026) |
 | Numerical check of the response of the mean smeared action to curvature, by adding one point | This note |
 | Entropy of sprinklings in conformally flat 4D diamonds | This note; we know of no earlier calculation |
-| Proposition 1, on growth with the phase of the action | This note; we know of no earlier statement |
+| Propositions 1 and 2, on growth with the phase of the action | This note; we know of no earlier statement |
 
 ## The action responds to curvature as it should
 
@@ -148,7 +148,27 @@ We take the two-dimensional action 2(n − 2N₀ + 4N₁ − 2N₂), smeared wit
 
 which is a multiple of 2π only for a few isolated values of ε in (0, 1], where ε = 1 is the unsmeared action, and for none with ε < 2/7.
 
-For amplitudes that are operators, Srivastava and Surya show that two natural orderings of Bell causality force the operators to commute and lead back to complex sequential growth. Their third ordering is not covered by our proposition.
+For amplitudes that are operators, Srivastava and Surya show that two natural orderings of Bell causality force the operators to commute and lead back to complex sequential growth. For their third ordering, ordered by causal past, they found no such reduction. If every operator carries the phase of the action, it fails as well.
+
+In their setting every birth is an invertible operator, the later ones act on the left, the operators of all births from C add up to the identity I, and covariance is required on an initial state Ω.
+
+**Proposition 2.** Let the operator of each birth be exp(iθ)P, where P is Hermitian and positive definite and θ is the change of S − γₙ. If c₀ is not a multiple of π and c₁ − c₂ is not a multiple of 2π, no such growth satisfies the sum rule, covariance and any of the three orderings of Bell causality.
+
+*Proof.* From one point there are two births, unrelated and related, with operators Q₁ and I − Q₁. So exp(iu)P + exp(iv)P′ = I, with u − v = −c₀. The Hermitian and antihermitian parts give two linear equations for P and P′ with determinant sin(v − u) ≠ 0. Both are therefore multiples of I, and Q₁ is a number q.
+
+In two of the orderings all operators commute, and the argument of Proposition 1 applies. In the third, Srivastava and Surya prove that the unrelated births satisfy GₙGₖ⁻¹Gₘ = GₘGₖ⁻¹Gₙ for k < m, n. With k = 1 and G₁ = q, unrelated births at different stages commute.
+
+Write G₂(c) and G₃(c) for the unrelated births from the chains of two and three points, G₃(P) for that from P, and Q₂ and Q₃ for those from the antichains. Bell causality and the sum rule give, for the births above all three points,
+
+```math
+T_{\rm chain}=I-G_3(c)\,G_2(c)^{-1},\qquad T_P=I-G_3(P)\,Q_2^{-1}.
+```
+
+Covariance gives G₂(c)Ω = Q₂Ω and G₃(c)Ω = G₃(P)Ω = Q₃Ω. Both operators then send the vector w = Q₂Ω to Q₂Ω − Q₃Ω. So exp(iθ)P₁w = exp(iθ′)P₂w with P₁ and P₂ positive. The product with w shows that exp(i(θ − θ′)) is positive, and c₁ − c₂ is a multiple of 2π. ∎
+
+Here c₀ is −4 in two dimensions and −4/√6 in four, or −4ε² and −(4/√6) ε<sup>3/2</sup> for the smeared actions. The condition on c₀ only adds the isolated value ε = √π/2 in two dimensions.
+
+The hypothesis is strong, because it asks for the phase in every operator. One could ask for it only in the decoherence functional, that is, in the products of the resulting states. For the third ordering we do not know whether that is possible. Operators without an inverse are not covered either.
 
 Bell causality is essential at least at small sizes. Without it, a linear program, repeated over trial values of the constants, finds positive factors m(C) that satisfy 1 and 2 for all causal sets of up to five points. We found them for the unsmeared actions and for the smeared ones at ε = 0.5 and 0.1, in two and four dimensions. We have not shown that they extend to every n, and we know of no principle that would select one.
 
@@ -168,7 +188,7 @@ Each geometry then contributes the average of exp(iS) over its sprinklings, with
 - It does not show that matter fails to curve spacetime in such a sum. In general relativity the conformal factor is fixed by a constraint and is not a free field.
 - The simulations have at most 256 points and do not prove a limit.
 - Among all causal sets, those with a few layers are far more numerous than those that resemble any spacetime (Kleitman and Rothschild). Here only the latter are compared with each other.
-- Proposition 1 is about the phase of one family of actions. It does not exclude other growth amplitudes, nor growth without Bell causality.
+- Propositions 1 and 2 are about the phase of one family of actions. They do not exclude other growth amplitudes, nor growth without Bell causality.
 
 ## Programs
 
