@@ -41,6 +41,17 @@ for large n. The constant c from the proof is tiny. The article also has simulat
 - Read it: [article.md](phases-of-flat-sprinklings/article.md) or [article.pdf](phases-of-flat-sprinklings/article.pdf)
 - Programs: `phases-of-flat-sprinklings/code`. The compile commands are at the top of `exchanges.py` (seconds) and `smearing.py` (about 5 minutes). `first_order_4d.py` takes about 7 minutes. `slab4d.py` takes about 1 minute.
 
+## Fourth article: action against entropy
+
+Can a quantum sum over causal sets find the geometries of Einstein's equations if every causal set has the same weight and the phase of its action? The article has three results:
+
+1. The mean smeared action responds to curvature with the coefficient that general relativity requires. This was checked for the conformal factor only.
+2. The entropy of a random sprinkling also depends on the geometry, at order n. In four dimensions, among the conformally flat diamonds we simulated, positively curved ones have more entropy than the flat one.
+3. Except at isolated values of the parameters, no scalar amplitude for sequential growth can carry the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality.
+
+- Read it: [article.md](action-against-entropy/article.md) or [article.pdf](action-against-entropy/article.pdf)
+- Programs: `action-against-entropy/code`. The compile commands are at the top of each file. `growth.py` and `entropy_exact_2d.py` take seconds, `growth_lp.py` less than a minute, and `entropy_tables.py` about 35 minutes.
+
 ## Code of the first article
 
 Python 3 with NumPy, SciPy and SymPy, and a C compiler.
@@ -66,7 +77,7 @@ gcc -O3 -o sprinkle sprinkle.c -lm && ./sprinkle 1 20000 300 1
 
 ## Status
 
-No specialist has checked the proofs. We found no earlier statement of the theorems of the three articles, which does not establish priority. If you know of one, or find an error, please open an issue.
+No specialist has checked the proofs. We found no earlier statement of the main results of the four articles, which does not establish priority. If you know of one, or find an error, please open an issue.
 
 The closest related work is T. G. Hamilton, [Causal-set links see light-cone focusing](https://doi.org/10.5281/zenodo.23851815) (2026), which treats dimension 3 and higher.
 
