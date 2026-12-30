@@ -19,4 +19,4 @@ for H in (15, 30, 60):
     def full(T, H):                                                  # pairs() needs the new point in either half
         d = T; e = H-T; lo, hi = min(d, e), max(d, e)
         return S.one(d)+S.one(e)-S.pairs(0, lo, d, H)-S.pairs(lo, hi, d, H)-S.pairs(hi, H, d, H)
-    print(f"H = {H}: (a, integral, formula)", [(a, round((full((1-a)*H, H+h)-full((1-a)*H, H-h))/(2*h)/(C*H), 3), round(4*a+3*a*np.log(a)-3*a*a, 3)) for a in (.1, .3, .5, .7, .9)])
+    print(f"H = {H}: (a, integral, formula)", [(a, round(float(full((1-a)*H, H+h)-full((1-a)*H, H-h))/(2*h)/(C*H), 3), round(4*a+3*a*np.log(a)-3*a*a, 3)) for a in (.1, .3, .5, .7, .9)])

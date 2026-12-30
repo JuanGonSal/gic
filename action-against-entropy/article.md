@@ -2,7 +2,7 @@
 
 Juan González Salgueiro
 
-Preprint, 29 December 2026, second version. Not peer reviewed.
+Preprint, 29 December 2026; revised 31 December 2026. Not peer reviewed.
 
 ## Abstract
 
@@ -12,7 +12,7 @@ The action does its part. For time-dependent conformal perturbations of flat spa
 
 The weight does not cooperate. The entropy of a random sprinkling of n points changes with the geometry by an amount of order n. In two dimensions this is known and favours the flat diamond. In four dimensions our simulations with up to 256 points show that, among conformally flat diamonds, positively curved ones have more entropy than the flat one.
 
-Sequential growth does not repair this in its simplest form. Except at isolated values of the parameters, no scalar growth amplitude can have the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality, whatever positive factor multiplies it. The same holds for amplitudes that are operators, if each one is the phase of the action times a positive operator. For numbers it is enough to require Bell causality between births that have some past. If one only asks that unrelated regions be independent, solutions exist at small sizes, but they are far from unique.
+Sequential growth does not repair this in its simplest form. Except at isolated values of the parameters, no scalar growth amplitude can have the phase of the action and also satisfy covariance, the Markov sum rule and Bell causality, whatever positive factor multiplies it. The same holds for amplitudes that are operators, if each one is the phase of the action times a positive operator. For numbers it is enough to require Bell causality between births that have some past. If one only asks that unrelated regions be independent, solutions exist at small sizes for some of these actions, though not for the unsmeared one in four dimensions, and they are far from unique.
 
 ## What was known and what is new
 
@@ -29,7 +29,7 @@ Sequential growth does not repair this in its simplest form. Except at isolated 
 
 ## The action responds to curvature as it should
 
-Take the discreteness length ℓ equal to the reduced Planck length, ℓ² = 8πGħ, a smoothing length ℓₖ, and ε = (ℓ/ℓₖ)⁴. In units of ħ the smeared four-dimensional action of n points is
+Take the discreteness length ℓ equal to the reduced Planck length, ℓ² = 8πGħ, a smoothing length ℓₖ, and ε = (ℓ/ℓₖ)⁴. In units of ħ the smeared four-dimensional action of n points (Sorkin 2009; Benincasa and Dowker 2010; Dowker and Glaser 2013) is
 
 ```math
 \frac4{\sqrt6}\sqrt\varepsilon\Big[n-\varepsilon\sum_{x<y}f(m(x,y))\Big],
@@ -102,9 +102,9 @@ Change of entropy per point relative to the flat diamond:
 | 2 | 28 | 0.69 | 2.18 | 2.40 | 2.27 |
 | 2.6 | 36 |  |  | 2.78 | 2.60 |
 | 3.5 | 52 |  |  |  | 2.76 |
-| 3.9 |  |  |  |  | 2.33 |
+| 3.9 | 68 |  |  |  | 2.33 |
 
-The columns for n = 128 and 256 come from the identity. The column for n = 8 comes from sampling posets directly. The last column is a different approximation: the mean logarithm of the volume in which one point can move without changing its relations to 256 others. Its errors are 0.02 to 0.04. The three methods agree on the sign, and the last two nearly on the size.
+The columns for n = 128 and 256 come from the identity. The column for n = 8 comes from sampling posets directly. The last column is a different approximation: minus the mean logarithm of the volume in which one point can move without changing its relations to 256 others. Its errors are 0.02 to 0.04. The three methods agree on the sign, and the last two nearly on the size.
 
 Statistical errors at n = 256 are 0.015. The systematic error is larger, about 0.06. The entropies themselves have not converged and are lower bounds: with four times more steps the flat value rises by 3.6%, while a difference we tested moved from 0.75 to 0.70.
 
@@ -126,7 +126,7 @@ The derivative of a local covariant functional with respect to the density is co
 
 In the growth models of Rideout and Sorkin, points are born one at a time. Classical models do not help here: Brightwell and Georgiou proved that any continuum limit of them is almost surely a semiorder, so no region of Minkowski space of dimension two or more is such a limit. The theorem concerns the whole causal set, not regions inside it.
 
-In quantum growth the transition probabilities become amplitudes. One can ask whether such an amplitude can carry the phase of the action.
+In quantum growth the transition probabilities become amplitudes. The resulting measure may fail to extend to infinite causal sets (Dowker, Johnston and Surya 2010) or extend (Surya and Zalel 2020). One can ask whether such an amplitude can carry the phase of the action.
 
 Let ψ(C) be the amplitude of a naturally labelled causal set C, and a(C → C′) = ψ(C′)/ψ(C) the amplitude of a birth. We assume:
 
@@ -136,9 +136,9 @@ Let ψ(C) be the amplitude of a naturally labelled causal set C, and a(C → C�
 
 **Proposition 1.** Let S = αn + Σₖ cₖNₖ, where Nₖ is the number of pairs with k points between them. If c₁ − c₂ is not a multiple of 2π, no ψ = m(C) exp(i(S(C) − γₙ)), with m(C) > 0 for every C and real constants γₙ, satisfies 1, 2 and 3.
 
-*Proof.* Let gₙ be the amplitude for a birth unrelated to all of the n existing points. It depends only on n. To see this, let C be B plus a maximal point e with past A. Covariance equates the two orders of adding e and an unrelated point to B, and Bell causality gives e the same amplitude, relative to the unrelated birth, in both. Hence C has the same unrelated-birth amplitude as B plus an isolated point, and repeating this reduces C to the antichain. No amplitude vanishes, because m > 0. By Bell causality, a birth with past A has amplitude (gₙ/g<sub>|A|</sub>) times that of the birth above everything in A alone, and the sum rule gives the latter as 1 minus the other births. Apply this to two causal sets with three points: the chain a < b < c, and the set P with a < c and b < c only. For both, the birth of x above all three points comes out as (g₂ − g₃)/g₂. Hence the two amplitudes are equal. This already follows from the general solution of Rideout and Sorkin; what we add is the comparison with the phase of the action.
+*Proof.* Let gₙ be the amplitude for a birth unrelated to all of the n existing points. It depends only on n. To see this, let C be B plus a maximal point e with past A. Covariance equates the two orders of adding e and an unrelated point to B, and Bell causality gives e the same amplitude, relative to the unrelated birth, in both. Hence C has the same unrelated-birth amplitude as B plus an isolated point, and repeating this reduces C to the antichain. No amplitude vanishes, because m > 0. By Bell causality, a birth with past A has amplitude (gₙ/g<sub>|A|</sub>) times that of the birth above everything in A alone, and the sum rule gives the latter as 1 minus the other births. Apply this to two causal sets with three points: the chain a < b < c, and the set Λ with a < c and b < c only. For both, the birth of x above all three points comes out as (g₂ − g₃)/g₂. Hence the two amplitudes are equal. This already follows from the general solution of Rideout and Sorkin; what we add is the comparison with the phase of the action.
 
-Both births start from three points, so αn and γₙ change equally. In the chain, x has one relation with no point between, one with one and one with two. In P it has one with none and two with one. The phases differ by c₁ − c₂. Since m > 0, equal amplitudes require this to be a multiple of 2π. ∎
+Both births start from three points, so αn and γₙ change equally. In the chain, x has one relation with no point between, one with one and one with two. In Λ it has one with none and two with one. The phases differ by c₁ − c₂. Since m > 0, equal amplitudes require this to be a multiple of 2π. ∎
 
 We take the two-dimensional action 2(n − 2N₀ + 4N₁ − 2N₂), smeared with prefactor 2ε, and ℓ² = 8πGħ in four dimensions. Then c₁ − c₂ in units of ħ is 12 in two dimensions and 100/√6 in four. Neither is a multiple of 2π, because π is transcendental. For another ℓ in four dimensions the value is multiplied by ℓ²/(8πGħ), and isolated values of ℓ are exceptional. For the smeared actions it is
 
@@ -150,7 +150,7 @@ which is a multiple of 2π only for a few isolated values of ε in (0, 1], where
 
 For amplitudes that are operators, Srivastava and Surya show that two natural orderings of Bell causality force the operators to commute and lead back to complex sequential growth. For their third ordering, ordered by causal past, they found no such reduction. If every operator carries the phase of the action, it fails as well.
 
-In their setting every birth is an invertible operator, the later ones act on the left, the operators of all births from C add up to the identity I, and covariance is required on an initial state Ω.
+In their setting every birth is an invertible operator, the later ones act on the left, the operators of all births from C add up to the identity I, and covariance is required on an initial state Φ.
 
 **Proposition 2.** Let the operator of each birth be exp(iθ)P, where P is Hermitian and positive definite and θ is the change of S − γₙ. If c₀ is not a multiple of π and c₁ − c₂ is not a multiple of 2π, no such growth satisfies the sum rule, covariance and any of the three orderings of Bell causality.
 
@@ -158,13 +158,13 @@ In their setting every birth is an invertible operator, the later ones act on th
 
 In two of the orderings all operators commute, and the argument of Proposition 1 applies. In the third, Srivastava and Surya prove that the unrelated births satisfy GₙGₖ⁻¹Gₘ = GₘGₖ⁻¹Gₙ for k < m, n. With k = 1 and G₁ = q, unrelated births at different stages commute.
 
-Write G₂(c) and G₃(c) for the unrelated births from the chains of two and three points, G₃(P) for that from P, and Q₂ and Q₃ for those from the antichains. Bell causality and the sum rule give, for the births above all three points,
+Write G₂(c) and G₃(c) for the unrelated births from the chains of two and three points, G₃(Λ) for that from the set Λ of Proposition 1, and Q₂ and Q₃ for those from the antichains. Bell causality and the sum rule give, for the births above all three points,
 
 ```math
-T_{\rm chain}=I-G_3(c)\,G_2(c)^{-1},\qquad T_P=I-G_3(P)\,Q_2^{-1}.
+T_{\rm chain}=I-G_3(c)\,G_2(c)^{-1},\qquad T_\Lambda=I-G_3(\Lambda)\,Q_2^{-1}.
 ```
 
-Covariance gives G₂(c)Ω = Q₂Ω and G₃(c)Ω = G₃(P)Ω = Q₃Ω. Both operators then send the vector w = Q₂Ω to Q₂Ω − Q₃Ω. So exp(iθ)P₁w = exp(iθ′)P₂w with P₁ and P₂ positive. The product with w shows that exp(i(θ − θ′)) is positive, and c₁ − c₂ is a multiple of 2π. ∎
+Covariance gives G₂(c)Φ = Q₂Φ and G₃(c)Φ = G₃(Λ)Φ = Q₃Φ. For G₃ the equalities first appear multiplied by birth operators of earlier stages. Those are invertible and commute with the G₃, because they are built from q and the unrelated births of stage 2, so they cancel. Both operators then send the vector w = Q₂Φ to Q₂Φ − Q₃Φ. So exp(iθ)P₁w = exp(iθ′)P₂w with P₁ and P₂ positive. The product with w shows that exp(i(θ − θ′)) is positive, and c₁ − c₂ is a multiple of 2π. ∎
 
 Here c₀ is −4 in two dimensions and −4/√6 in four, or −4ε² and −(4/√6) ε<sup>3/2</sup> for the smeared actions. The condition on c₀ only adds the isolated value ε = √π/2 in two dimensions.
 
@@ -187,16 +187,16 @@ Now let x be born from D with a past B that is not empty, and apply the sum rule
 ```math
 \begin{aligned}
 D=\{a,c\},\ B=\{a\}:&\quad t(\Lambda)\,y=t(\mathrm{chain})+t(L)\,v\\
-D=\{a<b,\ c\},\ B=\{a,c\}:&\quad t_1\,yu=t(\Lambda)\,y+t(N)\,vu\\
-D=\{a,c<d\},\ B=\{a\}:&\quad t_2\,u^2=t(\mathrm{chain})+t(L)\,v+t(N)\,vu
+D=\{a<b,\ c\},\ B=\{a,c\}:&\quad s_1\,yu=t(\Lambda)\,y+t(N)\,vu\\
+D=\{a<d,\ c<d\},\ B=\{a\}:&\quad s_2\,u^2=t(\mathrm{chain})+t(L)\,v+t(N)\,vu
 \end{aligned}
 ```
 
-Here Λ is two points below a third, L is a chain of two and a separate point, N is the poset a < b, a < x, c < x, and t₁ and t₂ belong to the two sets D with a maximum on top. The first and third lines give t₂u² = t(Λ)y + t(N)vu, which is the right side of the second. So t₁yu = t₂u² with t₁ and t₂ positive, and y = u. ∎
+Here Λ is two points below a third, L is a chain of two and a separate point, N is the poset a < b, a < x, c < x, and s₁ and s₂ are the values of t for the second and third set D with a maximum on top. The first and third lines give s₂u² = t(Λ)y + t(N)vu, which is the right side of the second. So s₁yu = s₂u² with s₁ and s₂ positive, and y = u. ∎
 
 This contains Proposition 1, with a weaker hypothesis but causal sets of five points.
 
-**Between unrelated regions only.** The weakest reasonable demand is that a region does not affect births in another region with no relations to it. Then ψ of a disjoint union is the product of the two values, up to factors that depend only on the sizes.
+**Between unrelated regions only.** A much weaker demand is that a region does not affect births in another region with no relations to it. Then ψ of a disjoint union is the product of the two values, up to factors that depend only on the sizes.
 
 **Proposition 4.** With this condition, covariance, the sum rule and m > 0, sin c₀ and sin c₁ have the same sign or both vanish.
 
@@ -228,13 +228,13 @@ with free constants tₖ, complex in the quantum case. The following is a mean-f
 e^{-\mu}\,T(V),\qquad T(V)=\sum_k t_k\frac{V^k}{k!} .
 ```
 
-In an action like Einstein’s, the effect of adding a point far from the faces does not depend on its depth. Add a point at a time s below a layer at height H. It raises the mean V of that layer, integrated over space, by 4πs³/3, and the mean μ, for large H, by
+In an action like Einstein’s, the effect of adding a point far from the faces does not depend on its depth. Add a point at a time s below a layer at height H (here a length, not the entropy). It raises the mean V of that layer, integrated over space, by 4πs³/3, and the mean μ, for large H, by
 
 ```math
 M(s)=2\pi\sqrt6\,H\,(4\alpha+3\alpha\ln\alpha-3\alpha^2),\qquad\alpha=s/H .
 ```
 
-Direct integration agrees with this to 1% at H = 30. The response of the layer is proportional to T′(V) 4πs³/3 − T(V) M(s). It must not depend on s, and it vanishes as s → 0, so it is zero. But M(s)/s³ depends on s, so T(V) = 0 for every V.
+Direct integration agrees with this to 1% at H = 30. The response of the layer is proportional to T′(V) 4πs³/3 − T(V) M(s). Moving the upper face shows that this response must not depend on s, for points far from both faces. But M(s) contains a term in s ln s, which neither s³ nor a constant can cancel. So T(V) = 0 for all large V, and for every V if the series for T converges everywhere.
 
 At this level, no scalar growth of this kind gives flat regions in four dimensions a nonzero amplitude with a local action, neither Einstein’s nor another. The argument ignores correlations, and it does not carry over automatically to a fixed number of points.
 

@@ -2,7 +2,7 @@
 
 Juan González Salgueiro
 
-Preprint, 28 December 2026. Not peer reviewed.
+Preprint, 28 December 2026; revised 31 December 2026. Not peer reviewed.
 
 ## Abstract
 
@@ -107,7 +107,7 @@ The length L enters only inside the logarithm, so the coefficient of ln ρ is �
 
 Subtract from the integrand its flat counterpart, with D = 1, κ = 1/6 and the same L. By the lemma, D − 1 and κ − 1/6 are q² times smooth functions of (q, p/q, n), and V ≥ c₀q²p². All bounds below are uniform in n.
 
-Fix a small δ > 0. In both integrals the part with p ≥ δ is exponentially small, so we take p ≤ δ. There the diamond is exactly p ≤ q ≤ L + bp + O(p²), and D and κ are defined and smooth for p ≤ q ≤ L.
+Fix a small δ > 0. In both integrals the part with p ≥ δ is exponentially small, so we take p ≤ δ. There the diamond is exactly p ≤ q ≤ L + bp + O(p²), and by the lemma D and κ are defined and smooth on a neighbourhood of it.
 
 1. **Corner, q ≤ ρ<sup>−1/4</sup>.** The difference is O(ρq⁴), on a region p ≤ q of area O(ρ<sup>−1/2</sup>). It contributes O(ρ<sup>−1/2</sup>). The parts of A√ρ and C with q ≤ ρ<sup>−1/4</sup>, after the same subtraction, are also O(ρ<sup>−1/2</sup>).
 2. **Rest of the cone, q ≥ ρ<sup>−1/4</sup>.** After the terms of order zero and one in p, the remainder of the subtracted integrand is O(ρq²p²) times a Gaussian of width 1/(q√ρ). Every second-order term carries a factor q² from D − 1 or κ − 1/6, and powers of ρq²p² are absorbed in the Gaussian. Its integral over p is O(ρ<sup>−1/2</sup>/q), and the integral of that over q is O(ρ<sup>−1/2</sup> ln ρ). Extending the p integral of the subtracted terms of order zero and one from p ≤ q to infinity costs O(q exp(−c₁ρq⁴)) at each q, with c₁ > 0, hence O(ρ<sup>−1/2</sup>) in total.
@@ -181,7 +181,7 @@ A separate calculation in Brinkmann coordinates does. There E, A and C reduce to
 | 9 | −3.2488 | −3.2409 | −3.2384 | −0.0002 |
 | 16 | 21.500 | 21.587 | 21.615 | −0.010 |
 
-The products settle to constants, so the remainder falls as 1/√ρ. The fits, with A, C and −3 fixed, show no logarithm, as the R term requires when R = 0. The last case is the least precise because it is close to a caustic.
+The products settle to constants, so the remainder falls as 1/√ρ. The fits, with A, C and −3 fixed, are consistent with no logarithm, as the R term requires when R = 0. The last case is the least precise because it is close to a caustic.
 
 ## Scope
 

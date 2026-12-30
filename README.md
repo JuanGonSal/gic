@@ -2,7 +2,7 @@
 
 Preprint and code. Not peer reviewed.
 
-A link in a causal set is a relation with nothing in between. For a random sprinkling of N elements into a causal interval of a 1+1 dimensional spacetime, the mean number of links is
+A link in a causal set is a relation with nothing in between. For a random sprinkling of N elements into a causal interval of a 1+1 dimensional spacetime whose space is a line, the mean number of links is
 
 ```math
 \langle N_0\rangle = N\,[\ln N+\gamma-2-I]+O(\sqrt N)

@@ -2,7 +2,7 @@
 
 Juan González Salgueiro
 
-Preprint, 28 December 2026; slab added 29 December 2026. Not peer reviewed.
+Preprint, 28 December 2026; slab added 29 December, revised 31 December 2026. Not peer reviewed.
 
 ## Abstract
 
@@ -10,7 +10,7 @@ In causal set theory a spacetime region is replaced by a random sprinkling of po
 
 In two dimensions, with the Benincasa–Dowker action and no smearing, they do not. The average of the phase over sprinklings of n points falls faster than any exponential in n, at every coupling except those where all phases are trivial. The proof exchanges coordinates of nearby points, at all scales at once.
 
-We then look at smearing over a length ℓ<sub>k</sub>. In two dimensions a variance formula stated in an unrefereed record implies that the phases align if ℓ<sub>k</sub> is much larger than (ℓ²L)<sup>1/3</sup>, where ℓ is the discreteness length and L the size of the region. In four dimensions, with ℓ equal to the reduced Planck length, simulations at a fixed number of points show no such rescue for a causal diamond: at fixed L/ℓ<sub>k</sub> the variance of the action in units of ħ tends to a nonzero limit as L/ℓ grows, and this limit increases with L/ℓ<sub>k</sub>. A slab between two flat faces, which has no joint, shows what remains: almost all of this variance per unit area comes from events within three smoothing lengths of the faces.
+We then look at smearing over a length ℓ<sub>k</sub>. In two dimensions a variance formula stated in an unrefereed record implies that the phases align if ℓ<sub>k</sub> is much larger than (ℓ²L)<sup>1/3</sup>, where ℓ is the discreteness length and L the size of the region. In four dimensions, with ℓ equal to the reduced Planck length, simulations at a fixed number of points, together with a calculation of the first-order term, indicate no such rescue for a causal diamond. At fixed L/ℓ<sub>k</sub> the variance of the action in units of ħ tends to a nonzero limit as L/ℓ grows, and this limit increases with L/ℓ<sub>k</sub>. A slab between two flat faces, which has no joint, shows what remains. Almost all of the first-order part of this variance, per unit area, comes from events within three smoothing lengths of the faces.
 
 ## What was known and what is new
 
@@ -48,7 +48,7 @@ The constant from the proof is tiny, at most about 1.6·10⁻¹⁶ (1 − |cos(b
 
 ### A shielded exchange
 
-A **pattern** is a set of 26 points: two central points x and y, and eight groups of three guards. Read from small to large, with the order inside each slot free:
+A **pattern** is a set of 26 points: two central points x and y, and eight groups of three guards. The names of the groups are compass points; S and N are not the action or a number of pairs here. Read from small to large, with the order inside each slot free:
 
 - in v: S; then SE and SW mixed; x; W and E mixed; y; NW and NE mixed; N
 - in u: W; then SW and NW mixed; x; S and N mixed; y; SE and NE mixed; E
@@ -102,7 +102,7 @@ which is at most n<sup>−cn</sup> for every c < p(1 − r)/(52 M ln 2) and larg
 
 ## Smearing in two dimensions
 
-The smeared action averages over random thinnings that keep each point with probability ε = (ℓ/ℓ<sub>k</sub>)². With m(x, y) the number of points between x and y, it is
+The smeared action (Sorkin 2009; Benincasa, Dowker and Schmitzer 2011) averages over random thinnings that keep each point with probability ε = (ℓ/ℓ<sub>k</sub>)². With m(x, y) the number of points between x and y, it is
 
 ```math
 2\varepsilon\Big[n-2\varepsilon\sum_{x<y}f(m(x,y))\Big],\qquad f(m)=(1-\varepsilon)^m\Big[1-\frac{2\varepsilon m}{1-\varepsilon}+\frac{\varepsilon^2m(m-1)}{2(1-\varepsilon)^2}\Big].
@@ -110,7 +110,7 @@ The smeared action averages over random thinnings that keep each point with prob
 
 Let T = εn. According to its description, the unrefereed Zenodo record 24770870 states, for a Poisson number of points and uniformly in 0 < ε ≤ 1, that as T → ∞ the variance is asymptotic to (c₁ε + T C(ε)) ln T, with C(ε) ≈ 7ε² for small ε, and that the limit is Gaussian. If T → ∞ and ε²T ln T → 0, the variance tends to zero, and the average phase has modulus tending to 1. In lengths this is ℓ<sub>k</sub> ≫ (ℓ²L)<sup>1/3</sup>, up to a logarithm. The description of another record, Zenodo 25030451, states a leading term for a fixed number of points too. We saw it only in search results and could not open the record.
 
-We simulated it at fixed n without using that formula. The sizes and the growth with ε are compatible with it, but at these n the terms without a logarithm are large: the leading term alone gives 0.53, 4.5 and 42 for the three rows below. Fits with such terms give between 7 and 8 for the coefficient whose limit is 7, depending on the range and weights, and do not determine c₁.
+We simulated it at fixed n without using that formula. The sizes and the growth with ε are compatible with it, but at these n the terms without a logarithm are large: the leading term with C(ε) = 7ε² and without c₁ gives 0.44, 4.1 and 38 for the three rows below. Fits with such terms give between 7 and 8 for the coefficient whose limit is 7, depending on the range and weights, and do not determine c₁.
 
 For n = 4000 points (600 sprinklings, statistical noise of the modulus about 0.04):
 
@@ -157,7 +157,7 @@ Two cautions. This term comes from the mean effect of adding one point. For larg
 
 ### A region without a joint
 
-Take the slab [0, H] × T³, with side at least 2H. It has two flat spacelike faces and no joint. We use ℓ<sub>k</sub> = 1 as the unit of length, a Poisson number of points and ℓ = ℓ<sub>p</sub>. Let V(x, y) be the volume of the interval between x and y, and
+Take the slab [0, H] × T³, where T³ is a flat torus with side at least 2H. It has two flat spacelike faces and no joint. We use ℓ<sub>k</sub> = 1 as the unit of length, a Poisson number of points and ℓ = ℓ<sub>p</sub>. Let V(x, y) be the volume of the interval between x and y, and
 
 ```math
 F(V)=e^{-V}\big(1-9V+8V^2-\tfrac43V^3\big).
